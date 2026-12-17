@@ -1,0 +1,7 @@
+# Импорт «Ракурса» в Figma Desktop
+
+Открой новый пустой Figma Design, одна пустая страница. Plugins → Development → New Plugin; Figma создаст папку с manifest.json. Запомни только её поле id (это не токен). Скопируй main.js и ui.html из этой папки архива в папку плагина. Замени содержимое manifest.json текстом manifest.template.json и верни свой id вместо REPLACE_WITH_YOUR_FIGMA_DEVELOPMENT_PLUGIN_ID. Запусти «Ракурс — локальный импорт учебного проекта» через меню Development; при отсутствии в списке выбери Import new plugin from manifest и укажи обновлённый manifest. При уже зарегистрированном ID используй оригинальную папку плагина.
+
+Выбери Rakurs-Figma-Pack.json, отметь, что открыт новый пустой файл, затем «Собрать 3 страницы». Present от S01_Register · Light: демо-вход → главная → новый проект → таймлайн. Проверь переходы в медиа, субтитры, звук и экспорт. Реальный Figma Desktop не запускался; Node-тест использует модель Plugin API. Если Development недоступен, импортируй SVG и свяжи экраны вручную во вкладке Prototype: переходы при простом импорте SVG не появляются.
+
+Можно использовать Prepare-Figma-Plugin.ps1 с параметрами -PluginId и -Destination (новая папка); PowerShell не запускался на Windows. Ничего не публикуй, не передавай ключи или токены.
