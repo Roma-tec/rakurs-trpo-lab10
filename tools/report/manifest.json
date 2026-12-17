@@ -1,0 +1,236 @@
+{
+  "docs": [
+    [
+      "docs/00-full-report.md",
+      "Введение и содержание"
+    ],
+    [
+      "docs/01-tech-spec.md",
+      "Техническое задание"
+    ],
+    [
+      "docs/02-research.md",
+      "Исследование и анализ аналогов"
+    ],
+    [
+      "docs/03-user-scenarios.md",
+      "Пользовательские сценарии"
+    ],
+    [
+      "docs/04-ia-userflow.md",
+      "Информационная архитектура"
+    ],
+    [
+      "docs/05-prototyping.md",
+      "Черновые и уточнённые макеты"
+    ],
+    [
+      "docs/06-style-moodboard.md",
+      "Стилистика и UI-kit"
+    ],
+    [
+      "docs/07-screens.md",
+      "Итоговые экраны"
+    ],
+    [
+      "docs/08-motion.md",
+      "Анимация"
+    ],
+    [
+      "docs/09-handoff.md",
+      "Передача разработчикам"
+    ],
+    [
+      "docs/10-report-and-delivery.md",
+      "Проверка и сдача"
+    ]
+  ],
+  "mood": [
+    [
+      "design/export/ui-kits/Moodboard.svg",
+      "Референсы и принципы оформления"
+    ]
+  ],
+  "kits": [
+    [
+      "design/export/ui-kits/UI_Kit_Light.svg",
+      "Светлый UI-kit"
+    ],
+    [
+      "design/export/ui-kits/UI_Kit_Dark.svg",
+      "Тёмный UI-kit"
+    ]
+  ],
+  "wire": [
+    [
+      "design/export/prototypes/WF_S01_Register_LoFi.svg",
+      "S01 · Регистрация · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S02_Home_LoFi.svg",
+      "S02 · Главная · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S03_NewProject_LoFi.svg",
+      "S03 · Новый проект · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S04_Editor_LoFi.svg",
+      "S04 · Редактор · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S05_Media_LoFi.svg",
+      "S05 · Медиатека · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S06_Captions_LoFi.svg",
+      "S06 · Субтитры · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S07_Audio_LoFi.svg",
+      "S07 · Звук · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S08_Export_LoFi.svg",
+      "S08 · Экспорт · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S09_Settings_LoFi.svg",
+      "S09 · Настройки · LoFi"
+    ],
+    [
+      "design/export/prototypes/WF_S01_Register_HiFi.svg",
+      "S01 · Регистрация · HiFi"
+    ],
+    [
+      "design/export/prototypes/WF_S02_Home_HiFi.svg",
+      "S02 · Главная · HiFi"
+    ],
+    [
+      "design/export/prototypes/WF_S03_NewProject_HiFi.svg",
+      "S03 · Новый проект · HiFi"
+    ],
+    [
+      "design/export/prototypes/WF_S04_Editor_HiFi.svg",
+      "S04 · Редактор · HiFi"
+    ],
+    [
+      "design/export/prototypes/WF_S05_Media_HiFi.svg",
+      "S05 · Медиатека · HiFi"
+    ],
+    [
+      "design/export/prototypes/WF_S06_Captions_HiFi.svg",
+      "S06 · Субтитры · HiFi"
+    ],
+    [
+      "design/export/prototypes/WF_S07_Audio_HiFi.svg",
+      "S07 · Звук · HiFi"
+    ],
+    [
+      "design/export/prototypes/WF_S08_Export_HiFi.svg",
+      "S08 · Экспорт · HiFi"
+    ],
+    [
+      "design/export/prototypes/WF_S09_Settings_HiFi.svg",
+      "S09 · Настройки · HiFi"
+    ]
+  ],
+  "diagrams": [
+    [
+      "design/diagrams/UML_Use_Case.svg",
+      "Диаграмма вариантов использования"
+    ],
+    [
+      "design/diagrams/User_Flow_Map_A4.svg",
+      "Общий User Flow · A4"
+    ],
+    [
+      "design/diagrams/UF01_Onboarding.svg",
+      "Первый проект"
+    ],
+    [
+      "design/diagrams/UF02_Review.svg",
+      "Проверка материала"
+    ],
+    [
+      "design/diagrams/UF03_Export.svg",
+      "Экспорт"
+    ]
+  ],
+  "light": [
+    [
+      "design/export/screens/S01_Register_Light.svg",
+      "S01 · Регистрация"
+    ],
+    [
+      "design/export/screens/S02_Home_Light.svg",
+      "S02 · Главная"
+    ],
+    [
+      "design/export/screens/S03_NewProject_Light.svg",
+      "S03 · Новый проект"
+    ],
+    [
+      "design/export/screens/S04_Editor_Light.svg",
+      "S04 · Редактор"
+    ],
+    [
+      "design/export/screens/S05_Media_Light.svg",
+      "S05 · Медиатека"
+    ],
+    [
+      "design/export/screens/S06_Captions_Light.svg",
+      "S06 · Субтитры"
+    ],
+    [
+      "design/export/screens/S07_Audio_Light.svg",
+      "S07 · Звук"
+    ],
+    [
+      "design/export/screens/S08_Export_Light.svg",
+      "S08 · Экспорт"
+    ],
+    [
+      "design/export/screens/S09_Settings_Light.svg",
+      "S09 · Настройки"
+    ]
+  ],
+  "dark": [
+    [
+      "design/export/screens/S01_Register_Dark.svg",
+      "S01 · Регистрация"
+    ],
+    [
+      "design/export/screens/S02_Home_Dark.svg",
+      "S02 · Главная"
+    ],
+    [
+      "design/export/screens/S03_NewProject_Dark.svg",
+      "S03 · Новый проект"
+    ],
+    [
+      "design/export/screens/S04_Editor_Dark.svg",
+      "S04 · Редактор"
+    ],
+    [
+      "design/export/screens/S05_Media_Dark.svg",
+      "S05 · Медиатека"
+    ],
+    [
+      "design/export/screens/S06_Captions_Dark.svg",
+      "S06 · Субтитры"
+    ],
+    [
+      "design/export/screens/S07_Audio_Dark.svg",
+      "S07 · Звук"
+    ],
+    [
+      "design/export/screens/S08_Export_Dark.svg",
+      "S08 · Экспорт"
+    ],
+    [
+      "design/export/screens/S09_Settings_Dark.svg",
+      "S09 · Настройки"
+    ]
+  ]
+}
