@@ -1,0 +1,302 @@
+{
+  "frame": {
+    "width": 1440,
+    "height": 900
+  },
+  "themes": [
+    "Light",
+    "Dark"
+  ],
+  "commonNavigation": [
+    {
+      "x": 28,
+      "y": 74,
+      "w": 133,
+      "h": 35,
+      "target": "S02",
+      "name": "Мои проекты",
+      "action": "NODE"
+    },
+    {
+      "x": 171,
+      "y": 74,
+      "w": 133,
+      "h": 35,
+      "target": "S03",
+      "name": "Новый проект",
+      "action": "NODE"
+    },
+    {
+      "x": 314,
+      "y": 74,
+      "w": 133,
+      "h": 35,
+      "target": "S04",
+      "name": "Монтаж",
+      "action": "NODE"
+    },
+    {
+      "x": 457,
+      "y": 74,
+      "w": 133,
+      "h": 35,
+      "target": "S05",
+      "name": "Медиатека",
+      "action": "NODE"
+    },
+    {
+      "x": 600,
+      "y": 74,
+      "w": 133,
+      "h": 35,
+      "target": "S06",
+      "name": "Субтитры",
+      "action": "NODE"
+    },
+    {
+      "x": 743,
+      "y": 74,
+      "w": 133,
+      "h": 35,
+      "target": "S07",
+      "name": "Звук",
+      "action": "NODE"
+    },
+    {
+      "x": 886,
+      "y": 74,
+      "w": 133,
+      "h": 35,
+      "target": "S08",
+      "name": "Экспорт",
+      "action": "NODE"
+    },
+    {
+      "x": 1029,
+      "y": 74,
+      "w": 133,
+      "h": 35,
+      "target": "S09",
+      "name": "Настройки",
+      "action": "NODE"
+    }
+  ],
+  "themeSwitch": {
+    "x": 1331,
+    "y": 16,
+    "w": 80,
+    "h": 40,
+    "target": "same-screen-other-theme",
+    "name": "Сменить тему",
+    "action": "NODE"
+  },
+  "screens": [
+    {
+      "id": "S01",
+      "slug": "Register",
+      "title": "Регистрация",
+      "path": "design/export/screens/S01_Register_{theme}.svg",
+      "actions": [
+        {
+          "x": 887,
+          "y": 558,
+          "w": 458,
+          "h": 50,
+          "target": "S02",
+          "name": "Создать профиль (демо)",
+          "action": "NODE"
+        },
+        {
+          "x": 887,
+          "y": 625,
+          "w": 458,
+          "h": 48,
+          "target": "S02",
+          "name": "Войти в демо",
+          "action": "NODE"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "slug": "Home",
+      "title": "Мои проекты",
+      "path": "design/export/screens/S02_Home_{theme}.svg",
+      "actions": [
+        {
+          "x": 1229,
+          "y": 167,
+          "w": 182,
+          "h": 46,
+          "target": "S03",
+          "name": "Новый проект",
+          "action": "NODE"
+        },
+        {
+          "x": 866,
+          "y": 481,
+          "w": 233,
+          "h": 47,
+          "target": "S04",
+          "name": "Открыть монтаж",
+          "action": "NODE"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "slug": "NewProject",
+      "title": "Новый проект",
+      "path": "design/export/screens/S03_NewProject_{theme}.svg",
+      "actions": [
+        {
+          "x": 1178,
+          "y": 752,
+          "w": 200,
+          "h": 45,
+          "target": "S04",
+          "name": "Создать проект",
+          "action": "NODE"
+        },
+        {
+          "x": 751,
+          "y": 752,
+          "w": 164,
+          "h": 45,
+          "target": "S02",
+          "name": "К проектам",
+          "action": "NODE"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "slug": "Editor",
+      "title": "Монтаж",
+      "path": "design/export/screens/S04_Editor_{theme}.svg",
+      "actions": [
+        {
+          "x": 1235,
+          "y": 164,
+          "w": 175,
+          "h": 48,
+          "target": "S08",
+          "name": "К экспорту",
+          "action": "NODE"
+        },
+        {
+          "x": 48,
+          "y": 533,
+          "w": 237,
+          "h": 39,
+          "target": "S05",
+          "name": "Открыть медиатеку",
+          "action": "NODE"
+        },
+        {
+          "x": 1108,
+          "y": 532,
+          "w": 277,
+          "h": 39,
+          "target": "S06",
+          "name": "Проверить субтитры",
+          "action": "NODE"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "slug": "Media",
+      "title": "Медиатека",
+      "path": "design/export/screens/S05_Media_{theme}.svg",
+      "actions": [
+        {
+          "x": 1067,
+          "y": 740,
+          "w": 320,
+          "h": 48,
+          "target": "S04",
+          "name": "К монтажу",
+          "action": "NODE"
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "slug": "Captions",
+      "title": "Субтитры",
+      "path": "design/export/screens/S06_Captions_{theme}.svg",
+      "actions": [
+        {
+          "x": 1174,
+          "y": 742,
+          "w": 208,
+          "h": 46,
+          "target": "S04",
+          "name": "К монтажу",
+          "action": "NODE"
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "slug": "Audio",
+      "title": "Звук",
+      "path": "design/export/screens/S07_Audio_{theme}.svg",
+      "actions": [
+        {
+          "x": 1129,
+          "y": 754,
+          "w": 254,
+          "h": 43,
+          "target": "S04",
+          "name": "К монтажу",
+          "action": "NODE"
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "slug": "Export",
+      "title": "Экспорт",
+      "path": "design/export/screens/S08_Export_{theme}.svg",
+      "actions": [
+        {
+          "x": 841,
+          "y": 737,
+          "w": 232,
+          "h": 48,
+          "target": "S04",
+          "name": "К монтажу",
+          "action": "NODE"
+        },
+        {
+          "x": 1091,
+          "y": 737,
+          "w": 294,
+          "h": 48,
+          "target": "ExportSuccess",
+          "name": "Экспортировать",
+          "action": "OVERLAY"
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "slug": "Settings",
+      "title": "Настройки",
+      "path": "design/export/screens/S09_Settings_{theme}.svg",
+      "actions": [
+        {
+          "x": 981,
+          "y": 752,
+          "w": 404,
+          "h": 45,
+          "target": "S02",
+          "name": "К проектам",
+          "action": "NODE"
+        }
+      ]
+    }
+  ]
+}
